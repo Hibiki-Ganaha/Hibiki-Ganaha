@@ -8,7 +8,7 @@ Currently working on a stock portfolio backester in Python/MATLAB to use in sink
 * Microsoft Office (Excel, Word, PowerPoint)
 
 ## A Bit About Me
-Hawkeye main in Marvel Rivals (never miss)
+Shiv, Warden, Drifter main in Deadlock
 <br/><br/>
 Currently Watching: 
 * Ranma ½
